@@ -18,15 +18,6 @@ _With the Quizlet app, you can:_
 * Learn from textbook solutions step-by-step
 
 
-### Example
-_Preview Screens for Mobile Apps_
-
-<img src="https://play-lh.googleusercontent.com/4syyBZ2yYYdzZilOOaZY1Aevv0ejPbkCkM2M3e4XbU1uQUJKHgeYVcA7gYFkx9lAcBG4=w5120-h2880-rw" width="200">
-<img src="https://play-lh.googleusercontent.com/OSvTT5ZFEl4cA7InqZtNqjjZe9nwrTInF1d0eRWhW68wjjDdw0luklNxrRA4HQ5uXSf_=w5120-h2880-rw" width="200">
-<img src="https://play-lh.googleusercontent.com/vyEgxsZedMfDyrUFm0m3GURE29YTmyVBpyUUbY1y9NiIrgucdtEhcT99S4baPqjDdIOU=w5120-h2880-rw" width="200">
-<img src="https://play-lh.googleusercontent.com/EzdnErmfdGXOg5dQvzE44iz6GdR4_DXCPwx1sUhsyRseglaLCQ_CgIzVupQUERDZ8OzB=w5120-h2880-rw" width="200">
-<img src="https://play-lh.googleusercontent.com/yQNSXSKouMSQTaGt7uzC0BXWDjgQDwcOJbgWulvEuNVvgZOoRYqkbwcEMFmIKldrdTfH=w5120-h2880-rw" width="200">
-
 _iOS Mobile App Store Overview:_
 | App Rating | Ages | Chart Ranking | Number of Languages Supported | Version |
 --- | --- | --- | --- | ---
@@ -36,3 +27,15 @@ _Android Google Play Store Overview:_
 | App Rating | Ages | Chart Ranking | Number of Languages Supported | Version |
 --- | --- | --- | --- | ---
 |516K Reviews ~ 4.4 / 5 Stars | Everyone | N/A | N/A | N/A|
+
+***
+
+### Example
+_Preview Screens for Mobile Apps_
+
+<img src="https://play-lh.googleusercontent.com/4syyBZ2yYYdzZilOOaZY1Aevv0ejPbkCkM2M3e4XbU1uQUJKHgeYVcA7gYFkx9lAcBG4=w5120-h2880-rw" width="200">
+<img src="https://play-lh.googleusercontent.com/OSvTT5ZFEl4cA7InqZtNqjjZe9nwrTInF1d0eRWhW68wjjDdw0luklNxrRA4HQ5uXSf_=w5120-h2880-rw" width="200">
+<img src="https://play-lh.googleusercontent.com/vyEgxsZedMfDyrUFm0m3GURE29YTmyVBpyUUbY1y9NiIrgucdtEhcT99S4baPqjDdIOU=w5120-h2880-rw" width="200">
+<img src="https://play-lh.googleusercontent.com/EzdnErmfdGXOg5dQvzE44iz6GdR4_DXCPwx1sUhsyRseglaLCQ_CgIzVupQUERDZ8OzB=w5120-h2880-rw" width="200">
+<img src="https://play-lh.googleusercontent.com/yQNSXSKouMSQTaGt7uzC0BXWDjgQDwcOJbgWulvEuNVvgZOoRYqkbwcEMFmIKldrdTfH=w5120-h2880-rw" width="200">
+
