@@ -24,10 +24,7 @@ _With the Quizlet app, you can:_
 ***
 
 ### Example
-_In this section provide an example of the conceptual information you plan to provide. A specific example often helps your users better understand a concept._
+_Preview Screens for iPhone Apps_
 
 
-## Reference
-### Summary
-_In this section provide a brief summary of the reference information plan to provide. This should allow the users to understand what they will find on this page._
-### <iOs Mobile App Ratings>
+
