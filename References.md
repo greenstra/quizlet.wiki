@@ -1,6 +1,9 @@
 # Summary
 Additional Information and reference values
 
+# Intro to the Quizlet App
+Example Pictures Reference Link: https://play.google.com/store/apps/details?id=com.quizlet.quizletandroid&gl=US&pli=1
+
 # Mobile App Ratings
 
 _iOS Mobile App Store Overview:_
