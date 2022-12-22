@@ -1,6 +1,11 @@
 ## Concept
 ### Summary
 _Quizlet is one of the easiest studying apps available for learning on mobile and desktop devices. Create your own flashcard study sets or study from sets created by students and teachers. Practice and memorize key terms with science-backed study tools to prepare for an upcoming test. With a vast range of categories to explore from, you can almost find anything you want to study for._
+
+| App Rating | Ages | Chart Ranking | Number of Languages Supported |
+--- | --- | --- | ---
+| 653K Ratings ~ 4.8 / 5 Stars | 4+ Years Old | #18 in Education| 16+ |
+
 ### Detailed Overview
 _With the Quizlet app, you can:._
 * Make flashcard sets
