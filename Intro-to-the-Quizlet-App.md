@@ -16,8 +16,9 @@ _With the Quizlet app, you can:_
 * Share flashcards
 * Study from questions in graded papers
 * Learn from textbook solutions step-by-step
+<br>
 
-> Available on desktop, iOS, and android mobile devices.
+**Available on desktop, iOS, and android mobile devices.***
 
 ***
 
