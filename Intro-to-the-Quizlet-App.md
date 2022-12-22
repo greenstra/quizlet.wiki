@@ -17,17 +17,6 @@ _With the Quizlet app, you can:_
 * Study from questions in graded papers
 * Learn from textbook solutions step-by-step
 
-_iOS Mobile App Store Overview:_
-| App Rating | Ages | Chart Ranking | Number of Languages Supported | Version |
---- | --- | --- | --- | ---
-| 653K Ratings ~ 4.8 / 5 Stars | 4+ Years Old | #18 in Education| 16+ | 7.18|
-
-_Android Google Play Store Overview:_
-| App Rating | Ages | Chart Ranking | Number of Languages Supported | Version |
---- | --- | --- | --- | ---
-|516K Reviews ~ 4.4 / 5 Stars | Everyone | N/A | N/A | N/A|
-
-***
 
 ### Example
 _Preview Screens for iPhone Apps_
@@ -38,3 +27,12 @@ _Preview Screens for iPhone Apps_
 <img src="https://play-lh.googleusercontent.com/EzdnErmfdGXOg5dQvzE44iz6GdR4_DXCPwx1sUhsyRseglaLCQ_CgIzVupQUERDZ8OzB=w5120-h2880-rw" width="230">
 <img src="https://play-lh.googleusercontent.com/yQNSXSKouMSQTaGt7uzC0BXWDjgQDwcOJbgWulvEuNVvgZOoRYqkbwcEMFmIKldrdTfH=w5120-h2880-rw" width="230">
 
+_iOS Mobile App Store Overview:_
+| App Rating | Ages | Chart Ranking | Number of Languages Supported | Version |
+--- | --- | --- | --- | ---
+| 653K Ratings ~ 4.8 / 5 Stars | 4+ Years Old | #18 in Education| 16+ | 7.18|
+
+_Android Google Play Store Overview:_
+| App Rating | Ages | Chart Ranking | Number of Languages Supported | Version |
+--- | --- | --- | --- | ---
+|516K Reviews ~ 4.4 / 5 Stars | Everyone | N/A | N/A | N/A|
