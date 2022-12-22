@@ -1,6 +1,6 @@
 ## Concept
 ### Summary
-_Quizlet is one of the easiest studying apps available for learning on mobile and desktop devices. You can create your own study set or you can study from flashcard sets created by students and teachers._
+_Quizlet is one of the easiest studying apps available for learning on mobile and desktop devices. You can create your own flashcard study set or you can study from flashcard sets created by students and teachers._
 ### Detailed Overview
 _In this section provide the details related to your conceptual information. This should allow the users to deep dive into understanding the concept. Use appropriate graphic or video files to explain the details._
 ### Example
