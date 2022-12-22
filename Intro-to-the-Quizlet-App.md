@@ -17,6 +17,7 @@ _With the Quizlet app, you can:_
 * Study from questions in graded papers
 * Learn from textbook solutions step-by-step
 
+> Available on desktop, iOS, and android mobile devices.
 
 ***
 
