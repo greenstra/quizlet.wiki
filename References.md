@@ -1,7 +1,7 @@
-Summary
+# Summary
 Additional Information and reference values
 
-#Mobile App Ratings
+# Mobile App Ratings
 
 _iOS Mobile App Store Overview:_
 | App Rating | Ages | Chart Ranking | Number of Languages Supported | Version |
