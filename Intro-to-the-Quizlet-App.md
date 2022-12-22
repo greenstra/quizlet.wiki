@@ -7,7 +7,7 @@ _Quizlet is one of the easiest studying apps available for learning on mobile an
 | 653K Ratings ~ 4.8 / 5 Stars | 4+ Years Old | #18 in Education| 16+ |
 
 ### Detailed Overview
-_With the Quizlet app, you can:._
+_With the Quizlet app, you can:_
 * Make flashcard sets
 * Study flashcards created by other users
 * Sort flashcards for a better review
