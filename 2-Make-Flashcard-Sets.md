@@ -1,4 +1,4 @@
-## Task
+## Task 1: Make a Flashcard Set
 ### Summary
 _In this section, you will learn how to make your own flashcard set from start to finish._
 ### Prerequisites
