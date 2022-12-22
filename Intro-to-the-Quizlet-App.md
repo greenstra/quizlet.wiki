@@ -2,7 +2,16 @@
 ### Summary
 _Quizlet is one of the easiest studying apps available for learning on mobile and desktop devices. Create your own flashcard study sets or study from sets created by students and teachers. Practice and memorize key terms with science-backed study tools to prepare for an upcoming test. With a vast range of categories to explore from, you can almost find anything you want to study for._
 ### Detailed Overview
-_In this section provide the details related to your conceptual information. This should allow the users to deep dive into understanding the concept. Use appropriate graphic or video files to explain the details._
+_With the Quizlet app, you can:._
+* Make flashcard sets
+* Study flashcards created by other users
+* Sort flashcards for a better review
+* Take a practice test
+* Turn flashcards into an interactive game
+* Use Learn to study
+* Share flashcards
+* Study from questions in graded papers
+* Learn from textbook solutions step-by-step
 ### Example
 _In this section provide an example of the conceptual information you plan to provide. A specific example often helps your users better understand a concept._
 
