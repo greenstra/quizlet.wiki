@@ -19,7 +19,7 @@ _With the Quizlet app, you can:_
 
 
 ### Example
-_Preview Screens for iPhone Apps_
+_Preview Screens for Mobile Apps_
 
 <img src="https://play-lh.googleusercontent.com/4syyBZ2yYYdzZilOOaZY1Aevv0ejPbkCkM2M3e4XbU1uQUJKHgeYVcA7gYFkx9lAcBG4=w5120-h2880-rw" width="200">
 <img src="https://play-lh.googleusercontent.com/OSvTT5ZFEl4cA7InqZtNqjjZe9nwrTInF1d0eRWhW68wjjDdw0luklNxrRA4HQ5uXSf_=w5120-h2880-rw" width="200">
