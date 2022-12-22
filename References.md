@@ -1,4 +1,14 @@
 Summary
-In this section provide a brief summary of the reference information plan to provide. This should allow the users to understand what they will find on this page.
+Additional Information and reference values
 
-Choose an appropriate heading for your reference information, then list it. Often the table format fits nice for reference information.
+#Mobile App Ratings
+
+_iOS Mobile App Store Overview:_
+| App Rating | Ages | Chart Ranking | Number of Languages Supported | Version |
+--- | --- | --- | --- | ---
+| 653K Ratings ~ 4.8 / 5 Stars | 4+ Years Old | #18 in Education| 16+ | 7.18|
+
+_Android Google Play Store Overview:_
+| App Rating | Ages | Chart Ranking | Number of Languages Supported | Version |
+--- | --- | --- | --- | ---
+|516K Reviews ~ 4.4 / 5 Stars | Everyone | N/A | N/A | N/A|
