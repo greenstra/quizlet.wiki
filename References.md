@@ -12,3 +12,5 @@ _Android Google Play Store Overview:_
 | App Rating | Ages | Chart Ranking | Number of Languages Supported | Version |
 --- | --- | --- | --- | ---
 |516K Reviews ~ 4.4 / 5 Stars | Everyone | N/A | N/A | N/A|
+
+* N/A = Non-applicable
